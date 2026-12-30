@@ -1,0 +1,34 @@
+===================================================================
+       ANIMATED CAPTIONS LITE - ADOBE AFTER EFFECTS (WINDOWS)
+     Transcrição 100% Local + Estilos Virais + Animações Rápidas
+===================================================================
+
+COMO INSTALAR (100% AUTOMÁTICO E SEM TERMINAL):
+-------------------------------------------------------------------
+1. Extraia toda esta pasta do arquivo .ZIP (não execute de dentro do ZIP).
+2. Dê dois cliques em: Instalar Animated Captions
+   - Tudo roda em segundo plano com uma barra visual limpa (sem abrir
+     janela preta de terminal e sem precisar de UXP Developer Tool!).
+   - Na primeira vez, os componentes gratuitos de transcrição local são
+     configurados automaticamente em segundo plano.
+3. Se o Adobe After Effects estiver aberto durante a instalação,
+   feche-o e abra novamente.
+
+COMO ABRIR E USAR NO AFTER EFFECTS:
+-------------------------------------------------------------------
+1. No menu superior do After Effects, clique em:
+   Janela > Extensões > Animated Captions Lite
+   (Em inglês: Window > Extensions > Animated Captions Lite)
+2. Abra uma Composição com seu vídeo/áudio e clique em:
+   "1A. Transcrever camada da composição"
+3. Escolha o Design Visual + Animação (dica: coloque *asteriscos* ao
+   redor de palavras que queira destacar gigantes, ou clique no ícone ⚙
+   de qualquer frase para editar palavra por palavra, brilho e contorno).
+4. Clique em: "3. Aplicar / Atualizar na Composição".
+   - Ative a chave "⚡ Tempo real" quando quiser ver ajustes de cor,
+     posição, brilho e tamanho refletirem sozinhos na Composição!
+
+DESINSTALAÇÃO:
+-------------------------------------------------------------------
+- Para remover o plugin quando quiser, dê dois cliques em:
+  Desinstalar Animated Captions
